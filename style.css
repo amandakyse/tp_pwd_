@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #3a86ff;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background-color: #ec388c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+.logo {
+  width: 700px;      /* ubah angka ini untuk atur ukuran */
+  height: 350px;
+  object-fit: cover; /* supaya proporsional */
+  border-radius: 5px; /* opsional, kalau mau agak membulat */
+  margin: 5px 10px;   /* beri jarak dari teks di sebelahnya */
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+  font-size:70px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  background-color: #4789f2;
+  padding: 20px;
+  flex: 1;
+}
+
+article {
+  background-color: #fb079d;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+aside {
+  background-color: #ff006e;
+  color: white;
+  padding: 30px;
+  border-radius: 30px;;
+}
+
+footer {
+  background-color: #066bd6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+@media (max-width: 768px) {
+  section {
+    grid-template-columns: 1fr;
+  }
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
